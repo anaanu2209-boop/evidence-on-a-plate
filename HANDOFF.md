@@ -20,3 +20,4 @@ Read the [research record](RESEARCH.md) for hypotheses, analysis limits, referen
 
 - 2026-12-31 · A supplied nutrition roadmap provided questions. Only independently sourced human evidence supports results. Illustrative molecular outputs were excluded.
 - 2026-12-31 · The owner requested independent project repositories grouped by topic. Preserved this study’s original ID, evidence and limitations. The project now runs on loopback port 8776.
+- 2026-12-31 · Added the Codex `setup` prompt and a guided Docker experiment. The helper checks local prerequisites, runs the analysis tests and compares 3 scenarios against the bundled pilot. The research assumptions and next study remain unchanged.

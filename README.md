@@ -2,6 +2,8 @@
 
 Does a published study actually connect this food to the requested biomarker, tissue and time window?
 
+**New here?** Open this clone in Codex and type **`setup`**. You’ll get an explanation in plain language, a technical research walkthrough, Docker checks and a guided experiment. For a terminal start run `python3 tools/setup.py` or follow the [step-by-step guide](SETUP.md).
+
 **006 · nutrition-gene-stats · Exploratory pilot**
 
 Evidence mapping · Human studies · 6 endpoint records

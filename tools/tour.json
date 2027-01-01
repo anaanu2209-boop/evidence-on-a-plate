@@ -1,0 +1,40 @@
+{
+  "title": "Food evidence atlas",
+  "slug": "atlas",
+  "compose": "anushka-006-atlas",
+  "port": 8776,
+  "cases": [
+    {
+      "name": "Whole salmon and RNA",
+      "controls": {},
+      "expect": {
+        "direct": 0
+      }
+    },
+    {
+      "name": "Fish oil, white adipose tissue, weeks",
+      "controls": {
+        "food": "oil",
+        "tissue": "adipose",
+        "window": "weeks"
+      },
+      "expect": {
+        "direct": 1,
+        "rows.0.ref": "N5",
+        "rows.0.status": "Direct record"
+      }
+    },
+    {
+      "name": "Salmon and exposure markers",
+      "controls": {
+        "food": "salmon",
+        "outcome": "exposure"
+      },
+      "expect": {
+        "direct": 1,
+        "rows.0.ref": "N1",
+        "rows.0.status": "Direct record"
+      }
+    }
+  ]
+}
